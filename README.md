@@ -20,6 +20,8 @@ For MANC, optic-lobe and male-cns datasets, predictions are sourced from the neu
 
 In all cases, analysis was restricted to a particular set of neurotransmitters and assumed a single neurotransmitter per neuron (see publications for further detail). Neurons with fewer than 100 presynapses are excluded.
 
+FANC is not included: no per-neuron neurotransmitter predictions have been published for it. The FANC CAVE `neurotransmitter_hemilineage_table` assigns a fast neurotransmitter (acetylcholine, GABA or glutamate) from hemilineage identity, but this is an inference from hemilineage rather than a prediction from synapse images and has no confidence values, so it is not comparable to the data used here.
+
 ## Contact
 
 Please use this GitHub repository's [Issue tracker](https://github.com/VirtualFlyBrain/vfb-neurotransmitter-predictions/issues) to report errors or specific concerns related to the ontology.
